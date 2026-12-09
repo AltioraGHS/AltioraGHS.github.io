@@ -76,9 +76,10 @@ p{margin:0 0 1rem}
 
 /* Hero : centré, très grand titre, emblème en filigrane */
 .hero{position:relative;overflow:hidden;color:#fff;text-align:center;background:
-  radial-gradient(1000px 560px at 50% -10%,rgba(0,183,197,.30),transparent 62%),
-  radial-gradient(800px 600px at 100% 40%,rgba(30,90,200,.32),transparent 60%),
-  linear-gradient(180deg,#011B47 0%,#00112B 100%)}
+  radial-gradient(1000px 560px at 50% -10%,rgba(0,183,197,.26),transparent 62%),
+  linear-gradient(180deg,rgba(1,27,71,.80) 0%,rgba(1,27,71,.72) 45%,rgba(0,17,43,.96) 100%),
+  url(/assets/hero-cabin.jpg) center 58%/cover no-repeat,
+  #011B47}
 .hero .container{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:min(88vh,820px);padding-top:6rem;padding-bottom:6rem}
 .hero .container>div:first-child{display:flex;flex-direction:column;align-items:center}
 .hero .sub{font-family:var(--head);font-weight:600;letter-spacing:.18em;font-size:.82rem;color:var(--accent-light);margin-bottom:1.6rem}
@@ -87,7 +88,7 @@ p{margin:0 0 1rem}
 @supports (-webkit-background-clip:text) or (background-clip:text){.hero h1 span{-webkit-text-fill-color:transparent;color:transparent}}
 .hero .lead{max-width:40rem;color:#C9D5EA;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.5;margin-bottom:2.6rem}
 .cta{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;justify-content:center}
-.emblem{position:absolute;z-index:0;left:50%;top:50%;width:min(78vw,760px);transform:translate(-50%,-46%);opacity:.08;pointer-events:none}
+.emblem{position:absolute;z-index:0;left:50%;top:50%;width:min(78vw,760px);transform:translate(-50%,-46%);opacity:.05;pointer-events:none}
 .emblem img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 40%,transparent 92%);mask-image:linear-gradient(#000 40%,transparent 92%)}
 
 /* Chiffres clés : grands, sur fond sombre */
@@ -96,7 +97,8 @@ p{margin:0 0 1rem}
 .facts li{border-top:1px solid rgba(255,255,255,.18);padding-top:1.6rem}
 .facts strong{display:block;font-family:var(--head);font-size:clamp(3.4rem,7vw,5.6rem);line-height:1;letter-spacing:-.04em;color:#fff;margin-bottom:.9rem}
 @supports (-webkit-background-clip:text) or (background-clip:text){.facts strong{background:linear-gradient(180deg,#fff 30%,#7FE3EC);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}}
-.facts span{display:block;color:#B4C3DC;font-size:1.02rem;line-height:1.45}
+.facts span{display:block;color:#B4C3DC;font-size:1rem;line-height:1.45}
+.facts span b{display:block;font-family:var(--head);font-size:1.3rem;line-height:1.2;letter-spacing:-.01em;color:#fff;margin-bottom:.25rem}
 @media (max-width:1000px){.facts ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){
   .facts{padding:4rem 0}
@@ -128,8 +130,9 @@ p{margin:0 0 1rem}
 .bento .card:nth-child(1) .icon-chip,.bento .card:nth-child(5) .icon-chip{background:rgba(255,255,255,.1);color:var(--accent-light)}
 @media (max-width:900px){
   .bento{grid-template-columns:1fr}
-  .bento .card,.bento .card:nth-child(1),.bento .card:nth-child(2),.bento .card:nth-child(6){grid-column:auto;min-height:15rem;padding:2rem}
-  .bento .icon-chip{margin-bottom:1.6rem}
+  .bento .card,.bento .card:nth-child(1),.bento .card:nth-child(2),.bento .card:nth-child(6){grid-column:auto;min-height:0;padding:1.7rem;justify-content:flex-start}
+  .bento .icon-chip{margin-bottom:1.1rem}
+  .bento .card p{font-size:1.02rem}
 }
 
 /* Pourquoi Altiora : trois colonnes numérotées */
@@ -145,6 +148,10 @@ p{margin:0 0 1rem}
 .about h2{margin-bottom:1.2rem}
 .about .lead{color:var(--muted);font-size:1.25rem;line-height:1.55}
 .chips{list-style:none;padding:0;margin:1.8rem 0 0;display:flex;flex-wrap:wrap;gap:.55rem}
+.chips.key{margin-top:1.6rem;gap:.7rem}
+.chips.key li{background:var(--accent-soft);border-color:#B7E9EE;color:var(--navy);font-size:1rem;padding:.55rem 1.15rem;line-height:1.35}
+.edu{margin:1.2rem 0 0;color:var(--muted);font-size:.98rem;line-height:1.55}
+.edu strong{color:var(--navy)}
 .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.95rem;color:var(--navy);font-weight:600}
 .timeline{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line)}
 .timeline li{position:relative;padding:0 0 2.2rem 1.2rem}
@@ -213,7 +220,7 @@ textarea{min-height:120px;resize:vertical}
 .nav a.lang{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.12rem .65rem;font-family:var(--head);font-size:.74rem;letter-spacing:.06em;opacity:1}
 .nav a.lang:hover{background:#fff;color:var(--navy);text-decoration:none}
 @media (max-width:760px){.nav a.lang{display:inline-flex}}
-.about .note{margin:1.8rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:1rem}
+.about .note{margin:1.8rem 0 0;padding:1.3rem 1.5rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff;color:var(--text);font-size:1rem;line-height:1.6}
 @media (max-width:760px){.section{padding:4.5rem 0}.section-head{margin-bottom:2.6rem}}
 @media (max-width:560px){th,td{padding:.95rem 1rem}td.price{white-space:normal;font-size:.98rem}.table-note{padding:.9rem 1rem}}
 
