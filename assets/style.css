@@ -119,6 +119,7 @@ p{margin:0 0 1rem}
 .bento .card{grid-column:span 4;max-width:none;flex:none;min-height:21rem;padding:2.4rem;border:0;border-radius:var(--radius-xl);background:var(--bg-soft);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
 .bento .card:nth-child(1){grid-column:span 7}
 .bento .card:nth-child(2){grid-column:span 5}
+.bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0%,rgba(245,247,250,.55) 38%,var(--bg-soft) 66%),url(/assets/audits-mosaic.jpg) center top/cover no-repeat,var(--bg-soft)}
 .bento .card:nth-child(6){grid-column:span 12;min-height:16rem;background:linear-gradient(120deg,var(--accent-soft),#fff 90%);border:1px solid var(--line)}
 .bento .card:hover{transform:scale(1.012);box-shadow:0 24px 50px rgba(1,27,71,.14)}
 .bento .icon-chip{margin:0 0 auto}
@@ -133,6 +134,8 @@ p{margin:0 0 1rem}
   .bento .card,.bento .card:nth-child(1),.bento .card:nth-child(2),.bento .card:nth-child(6){grid-column:auto;min-height:0;padding:1.7rem;justify-content:flex-start}
   .bento .icon-chip{margin-bottom:1.1rem}
   .bento .card p{font-size:1.02rem}
+  .bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.6) 5.5rem,var(--bg-soft) 9rem),url(/assets/audits-mosaic.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
+  .bento .card:nth-child(2) .icon-chip{margin-bottom:2.8rem}
 }
 
 /* Pourquoi Altiora : trois colonnes numérotées */
