@@ -120,6 +120,7 @@ p{margin:0 0 1rem}
 .bento .card:nth-child(1){grid-column:span 7}
 .bento .card:nth-child(2){grid-column:span 5}
 .bento .card:nth-child(1){min-height:27rem;background:linear-gradient(180deg,rgba(1,27,71,.30) 0%,rgba(1,27,71,.10) 35%,rgba(1,27,71,.80) 66%,var(--navy) 100%),url(/assets/aeromed-cabin.jpg) center top/cover no-repeat,var(--navy)}
+.bento .card:nth-child(4){background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,0) 4.5rem,rgba(245,247,250,.65) 8.5rem,var(--bg-soft) 11.4rem),url(/assets/medtourism-suite.jpg) center top/max(100%,22rem) 11.5rem no-repeat,var(--bg-soft)}
 .bento .card:nth-child(3){min-height:24rem;background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,0) 4.5rem,rgba(245,247,250,.65) 8.5rem,var(--bg-soft) 11.4rem),url(/assets/hospital-ward.jpg) center top/max(100%,22rem) 11.5rem no-repeat,var(--bg-soft)}
 .bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0%,rgba(245,247,250,.55) 38%,var(--bg-soft) 66%),url(/assets/audits-mosaic.jpg) center top/cover no-repeat,var(--bg-soft)}
 .bento .card:nth-child(6){grid-column:span 12;min-height:16rem;background:linear-gradient(120deg,var(--accent-soft),#fff 90%);border:1px solid var(--line)}
@@ -141,6 +142,8 @@ p{margin:0 0 1rem}
   .bento .card:nth-child(2) .icon-chip{margin-bottom:2.8rem}
   .bento .card:nth-child(3){min-height:0;background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.55) 5.5rem,var(--bg-soft) 9rem),url(/assets/hospital-ward.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
   .bento .card:nth-child(3) .icon-chip{margin-bottom:2.8rem}
+  .bento .card:nth-child(4){background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.55) 5.5rem,var(--bg-soft) 9rem),url(/assets/medtourism-suite.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
+  .bento .card:nth-child(4) .icon-chip{margin-bottom:2.8rem}
   .bento .card:nth-child(1){min-height:23rem;justify-content:flex-end;background:linear-gradient(180deg,rgba(1,27,71,.30) 0%,rgba(1,27,71,.08) 30%,rgba(1,27,71,.85) 52%,var(--navy) 62%),url(/assets/aeromed-cabin.jpg) center top/100% auto no-repeat,var(--navy)}
   .bento .card:nth-child(1) .icon-chip{margin-bottom:auto}
 }
