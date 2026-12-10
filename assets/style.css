@@ -124,11 +124,6 @@ p{margin:0 0 1rem}
 .bento .card:nth-child(3){min-height:24rem;background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,0) 4.5rem,rgba(245,247,250,.65) 8.5rem,var(--bg-soft) 11.4rem),url(/assets/hospital-ward.jpg) center top/max(100%,22rem) 11.5rem no-repeat,var(--bg-soft)}
 .bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0%,rgba(245,247,250,.55) 38%,var(--bg-soft) 66%),url(/assets/audits-mosaic.jpg) center top/cover no-repeat,var(--bg-soft)}
 .bento .card:nth-child(6){grid-column:span 12;min-height:16rem;background:linear-gradient(120deg,var(--accent-soft),#fff 90%);border:1px solid var(--line)}
-.bento .card:nth-child(6){min-height:19rem}
-.bento .card:nth-child(6)::before{content:"";position:absolute;top:1.1rem;right:1.1rem;bottom:1.9rem;aspect-ratio:1024/622;border-radius:.3rem;background:url(/assets/expert-ceremony.jpg) center/100% 100% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%);z-index:0}
-.bento .card:nth-child(6)>*{position:relative;z-index:1}
-.bento .card:nth-child(6) p{max-width:30rem}
-.bento .card:nth-child(6) .credit{position:absolute;right:1.1rem;bottom:.4rem;font-size:.7rem;line-height:1;color:var(--muted);z-index:1}
 .bento .card:hover{transform:scale(1.012);box-shadow:0 24px 50px rgba(1,27,71,.14)}
 .bento .icon-chip{margin:0 0 auto}
 .bento .card h3{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.025em;line-height:1.12;margin-bottom:.7rem}
@@ -150,8 +145,6 @@ p{margin:0 0 1rem}
   .bento .card:nth-child(3) .icon-chip{margin-bottom:2.8rem}
   .bento .card:nth-child(4){background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.55) 5.5rem,var(--bg-soft) 9rem),url(/assets/medtourism-suite.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
   .bento .card:nth-child(4) .icon-chip{margin-bottom:2.8rem}
-  .bento .card:nth-child(6)::before{position:static;order:-1;width:100%;height:auto;margin:0 0 1.4rem;aspect-ratio:1024/622;border-radius:.3rem;-webkit-mask-image:none;mask-image:none}
-  .bento .card:nth-child(6) .credit{position:static;order:-1;display:block;text-align:right;margin:-1rem 0 1.2rem}
   .bento .card:nth-child(5){min-height:0;background:linear-gradient(180deg,rgba(1,27,71,0) 0,rgba(1,27,71,.1) 6rem,rgba(1,27,71,.8) 9.4rem,var(--navy) 10.6rem),url(/assets/crisis-helicopter.jpg) center top/100% auto no-repeat,var(--navy)}
   .bento .card:nth-child(5) .icon-chip{margin-bottom:5.3rem}
   .bento .card:nth-child(1){min-height:23rem;justify-content:flex-end;background:linear-gradient(180deg,rgba(1,27,71,.30) 0%,rgba(1,27,71,.08) 30%,rgba(1,27,71,.85) 52%,var(--navy) 62%),url(/assets/aeromed-cabin.jpg) center top/100% auto no-repeat,var(--navy)}
