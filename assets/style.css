@@ -119,13 +119,16 @@ p{margin:0 0 1rem}
 .bento .card{grid-column:span 4;max-width:none;flex:none;min-height:21rem;padding:2.4rem;border:0;border-radius:var(--radius-xl);background:var(--bg-soft);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
 .bento .card:nth-child(1){grid-column:span 7}
 .bento .card:nth-child(2){grid-column:span 5}
+.bento .card:nth-child(1){min-height:27rem;background:linear-gradient(180deg,rgba(1,27,71,.30) 0%,rgba(1,27,71,.10) 35%,rgba(1,27,71,.80) 66%,var(--navy) 100%),url(/assets/aeromed-cabin.jpg) center top/cover no-repeat,var(--navy)}
+.bento .card:nth-child(3){min-height:24rem;background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,0) 4.5rem,rgba(245,247,250,.65) 8.5rem,var(--bg-soft) 11.4rem),url(/assets/hospital-ward.jpg) center top/max(100%,22rem) 11.5rem no-repeat,var(--bg-soft)}
 .bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0%,rgba(245,247,250,.55) 38%,var(--bg-soft) 66%),url(/assets/audits-mosaic.jpg) center top/cover no-repeat,var(--bg-soft)}
 .bento .card:nth-child(6){grid-column:span 12;min-height:16rem;background:linear-gradient(120deg,var(--accent-soft),#fff 90%);border:1px solid var(--line)}
 .bento .card:hover{transform:scale(1.012);box-shadow:0 24px 50px rgba(1,27,71,.14)}
 .bento .icon-chip{margin:0 0 auto}
 .bento .card h3{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.025em;line-height:1.12;margin-bottom:.7rem}
 .bento .card p{font-size:1.1rem;line-height:1.5;max-width:34rem}
-.bento .card:nth-child(1),.bento .card:nth-child(5){background:linear-gradient(155deg,var(--navy-3) 0%,var(--navy) 70%);color:#fff}
+.bento .card:nth-child(1),.bento .card:nth-child(5){color:#fff}
+.bento .card:nth-child(5){background:linear-gradient(155deg,var(--navy-3) 0%,var(--navy) 70%)}
 .bento .card:nth-child(1) h3,.bento .card:nth-child(5) h3{color:#fff}
 .bento .card:nth-child(1) p,.bento .card:nth-child(5) p{color:#C9D5EA}
 .bento .card:nth-child(1) .icon-chip,.bento .card:nth-child(5) .icon-chip{background:rgba(255,255,255,.1);color:var(--accent-light)}
@@ -136,6 +139,10 @@ p{margin:0 0 1rem}
   .bento .card p{font-size:1.02rem}
   .bento .card:nth-child(2){background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.6) 5.5rem,var(--bg-soft) 9rem),url(/assets/audits-mosaic.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
   .bento .card:nth-child(2) .icon-chip{margin-bottom:2.8rem}
+  .bento .card:nth-child(3){min-height:0;background:linear-gradient(180deg,rgba(245,247,250,0) 0,rgba(245,247,250,.55) 5.5rem,var(--bg-soft) 9rem),url(/assets/hospital-ward.jpg) center top/100% 9.5rem no-repeat,var(--bg-soft)}
+  .bento .card:nth-child(3) .icon-chip{margin-bottom:2.8rem}
+  .bento .card:nth-child(1){min-height:23rem;justify-content:flex-end;background:linear-gradient(180deg,rgba(1,27,71,.30) 0%,rgba(1,27,71,.08) 30%,rgba(1,27,71,.85) 52%,var(--navy) 62%),url(/assets/aeromed-cabin.jpg) center top/100% auto no-repeat,var(--navy)}
+  .bento .card:nth-child(1) .icon-chip{margin-bottom:auto}
 }
 
 /* Pourquoi Altiora : trois colonnes numérotées */
